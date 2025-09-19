@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>goated spill</title>
+</head>
+
+<body>
+
+    <div id="app">
+
+        
+        
+
+
+
+        
+        <div id="screenStart">
+            <h1> Cool Car Bro! </h1>
+            <button onclick="showGame()"> Start Spillet </button>
+        </div>
+
+
+        
+
+
+
+
+        <div id="screenGame" style="display: none;">
+
+            <h1> Spill Skjerm </h1>
+            <div id="event-container"></div>
+            <div id="valg"></div>
+            <button onclick="playRandomEvent()">Event btn</button>
+            <button onclick="showGameOver()">Game Over</button>
+            
+        </div>
+
+
+
+
+
+
+
+        <div id="screenOver" style="display: none;">
+            <h1> Game Over </h1>
+            <button onclick="showStart()">Tilbake til start</button>
+        </div>
+
+
+
+        
+
+    </div>
+
+
+
+    <script src="script.js"></script>
+    <script src="model.js"></script>
+    <script src="view.js"></script>
+    <script src="controller.js"></script>
+</body>
+
+</html>
